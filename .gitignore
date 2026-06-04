@@ -1,0 +1,20 @@
+# === CREDENCIALES Y CONFIGURACIÓN LOCAL ===
+.env
+
+# === ARCHIVOS GENERADOS POR PYTHON ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# === ARCHIVOS DE CONFIGURACIÓN DEL EDITOR ===
+.vscode/
+.idea/
+
+# === ARCHIVOS TEMPORALES DEL SISTEMA ===
+.DS_Store
+Thumbs.db
